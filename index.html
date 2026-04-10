@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinamik Portfoly</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+
+<body>
+  <!-- Mouse tracker blob -->
+  <div id="cursor-blob"></div>
+  <div id="cursor-blob-blur"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="bd-logo-group">
+      <div class="bd-logo" title="Bilal Dariyeri Logo">
+        <div class="bd-bg-gradient"></div>
+        <div class="bd-bg-inner"></div>
+        <div class="bd-glow"></div>
+        <div class="bd-letters">
+          <span class="bd-letter-b">B</span>
+          <span class="bd-letter-d">D</span>
+        </div>
+        <div class="bd-ring"></div>
+      </div>
+      <div class="bd-logo-text">
+        <span class="bd-name">BILAL DARIYERI</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Ana Sayfa</a></li>
+      <li><a href="#about">Hakkında</a></li>
+      <li><a href="#projects">Projeler</a></li>
+      <li><a href="#contact">İletişim</a></li>
+    </ul>
+  </nav>
+
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="highlight blue">Yapay Zeka</span><br />
+          Sistemleri ile <span class="highlight green">Geleceği</span><br />
+          <span class="highlight red">İnşa</span> Ediyorum.
+        </h1>
+        <p class="hero-subtitle">Agentic AI, Multi-Agent Orchestration ve Gelişmiş RAG Mimarileri ile yeni nesil dijital
+          iş akışları tasarlıyorum ve bunları ERP sistemlere entegre ediyorum.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Projelerim</a>
+          <a href="#contact" class="btn btn-secondary">Asistanımla Konuş</a>
+        </div>
+      </div>
+
+      <!-- Animated Background Elements -->
+      <div class="bg-shape shape-blue"></div>
+      <div class="bg-shape shape-red"></div>
+      <div class="bg-shape shape-yellow"></div>
+      <div class="bg-shape shape-green"></div>
+    </section>
+
+    <!-- About Section / Skills Bento Grid -->
+    <section id="about" class="about-section hidden">
+      <div class="container">
+        <h2 class="section-title">Gelişmiş Çözüm Mimarisi</h2>
+        <div class="bento-grid">
+          <div class="bento-item blue-glow">
+            <h3>Agentic Frameworks</h3>
+            <p>CrewAI, AutoGen, LangChain ile karmaşık otonom ajan iş akışları.</p>
+          </div>
+          <div class="bento-item red-glow span-2">
+            <h3>LLM & RAG Mimarisi</h3>
+            <p>Pinecone, Weaviate, Semantic Search ile bilgi
+              odaklı sistemler.</p>
+          </div>
+          <div class="bento-item yellow-glow row-span-2">
+            <h3>Sistem Mimarisi</h3>
+            <p>Scalable AI Infrastructure, MLOps, API Orchestration ve Enterprise Level otonom karar alma mekanizmaları.
+            </p>
+          </div>
+          <div class="bento-item green-glow">
+            <h3>Fullstack AI</h3>
+            <p>Next.js ile dinamik arayüzler ve Python tabanlı güçlü backend sistemleri entegrasyonu.</p>
+          </div>
+          <div class="bento-item blue-glow">
+            <h3>Data Engineering</h3>
+            <p>AI için veri temizleme, işleme ve otomatik pipelines yönetimi.</p>
+          </div>
+          <div class="bento-item blue-glow">
+            <h3>Enterprise Integration & Middleware</h3>
+            <p>Canias, SAP, IFS gibi ERP ekosistemlerinin modern API'lar ve otonom sistemlerle konuşturulması. Gerçek
+              zamanlı haberleşme katmanları geliştirme.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section hidden" data-github-user="BilalDariyeri">
+      <div class="container">
+        <h2 class="section-title">Proje vitrini</h2>
+        <p class="projects-section__lead">Kartlara tıklayınca mimari özet ve Mermaid şeması açılır. Yapay zeka asistanı
+          yalnızca sen sohbette soru gönderdiğinde yanıt verir — projeye tıklamak API çağrısı yapmaz.</p>
+
+        <h3 class="projects-subtitle">Serhat Ahmet Özdemir ile ortak projeler</h3>
+        <p class="projects-collab__note">Aşağıdaki çalışmalar Serhat Ahmet Özdemir ile birlikte yürütüldü.</p>
+        <div class="project-cards project-cards--featured project-cards--collab">
+          <article class="project-card project-card--neon project-card--neon-amber" data-project-card
+            data-project-name="S3M NAC Sistemi" data-github-link="https://github.com/BilalDariyeri/s3mproject"
+            data-tech-stack="FreeRADIUS, FastAPI, PostgreSQL, Redis, Docker">
+            <div class="project-img bg-s3m">
+              <div class="terminal-overlay">
+                <code>> radius_auth OK</code>
+                <code>> fastapi_policy eval</code>
+                <code>> postgres_sessions</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag tag--collab">Ortak · Serhat A. Özdemir</span>
+              <h3>S3M NAC Sistemi</h3>
+              <p>AAA, PAP/MAB, rate limit ve muhasebe oturumları — FreeRADIUS + FastAPI + Docker.</p>
+              <div class="project-links">
+                <span class="tech">FreeRADIUS</span>
+                <span class="tech">FastAPI</span>
+                <span class="tech">PostgreSQL</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project-card--neon project-card--neon-cyan" data-project-card
+            data-project-name="Stockcontrol" data-github-link="https://github.com/BilalDariyeri/Stockcontrol"
+            data-tech-stack="Python">
+            <div class="project-img bg-stock">
+              <div class="terminal-overlay">
+                <code>> inventory_sync</code>
+                <code>> python_api</code>
+                <code>> reports_ready</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag tag--collab">Ortak · Serhat A. Özdemir</span>
+              <h3>Stockcontrol</h3>
+              <p>Stok ve envanter takibi; Python ile modüler servis yapısı.</p>
+              <div class="project-links">
+                <span class="tech">Python</span>
+                <span class="tech">Stok</span>
+                <span class="tech">Rapor</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project-card--neon project-card--neon-violet" data-project-card
+            data-project-name="MUBA Muhasebe"
+            data-github-link="https://github.com/BilalDariyeri/MUBA-MUHASEBE-VE-MUSTERI-TAKIP-UYGULAMASI"
+            data-tech-stack="Python">
+            <div class="project-img bg-muba">
+              <div class="terminal-overlay">
+                <code>> muba_ledger</code>
+                <code>> musteri_takip</code>
+                <code>> fatura_flow</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag tag--collab">Ortak · Serhat A. Özdemir</span>
+              <h3>MUBA Muhasebe</h3>
+              <p>Muhasebe ve müşteri takip uygulaması; iş kuralları Python tarafında.</p>
+              <div class="project-links">
+                <span class="tech">Python</span>
+                <span class="tech">Muhasebe</span>
+                <span class="tech">CRM</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="projects-subtitle">Ana projeler</h3>
+        <div class="project-cards project-cards--featured">
+          <article class="project-card project-card--neon project-card--neon-violet" data-project-card
+            data-project-name="Yves Rocher AI" data-github-link="https://github.com/BilalDariyeri/callcenter"
+            data-tech-stack="Python, LiveKit, SIP/Verimor">
+            <div class="project-img bg-yves">
+              <div class="terminal-overlay">
+                <code>> livekit_room join...</code>
+                <code>> sip_bridge verimor OK</code>
+                <code>> python_voice_pipeline</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag">Ses &amp; AI</span>
+              <h3>Yves Rocher AI</h3>
+              <p>Gerçek zamanlı ses, Python ajan katmanı ve Verimor SIP ile uçtan uca müşteri hattı.</p>
+              <div class="project-links">
+                <span class="tech">Python</span>
+                <span class="tech">LiveKit</span>
+                <span class="tech">SIP/Verimor</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project-card--neon project-card--neon-cyan" data-project-card
+            data-project-name="Okutopia" data-github-link="https://github.com/BilalDariyeri/Okutopia"
+            data-tech-stack="Flutter, Node.js, MongoDB">
+            <div class="project-img bg-okutopia">
+              <div class="terminal-overlay">
+                <code>> flutter build release...</code>
+                <code>> node_api [MongoDB] connected</code>
+                <code>> sync OK</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag">Mobil &amp; Backend</span>
+              <h3>Okutopia</h3>
+              <p>Flutter arayüz, Node.js API ve MongoDB ile erişilebilir, senkron bir deneyim.</p>
+              <div class="project-links">
+                <span class="tech">Flutter</span>
+                <span class="tech">Node.js</span>
+                <span class="tech">MongoDB</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project-card--neon project-card--neon-emerald" data-project-card
+            data-project-name="EcoNode OSB" data-github-link="" data-tech-stack="IoT, Blockchain">
+            <div class="project-img bg-econode">
+              <div class="terminal-overlay">
+                <code>> iot_sensors ingest...</code>
+                <code>> blockchain_anchor verify</code>
+                <code>> osb_grid stable</code>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="tag">IoT &amp; Ledger</span>
+              <h3>EcoNode OSB</h3>
+              <p>Endüstriyel sensör ağı, ara katman ve blockchain ile karbon ve operasyon şeffaflığı.</p>
+              <div class="project-links">
+                <span class="tech">IoT</span>
+                <span class="tech">Blockchain</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-github-discover">
+          <p class="projects-github-discover__text">Diğer projelerime göz atmak istersen</p>
+          <a class="projects-github-discover__link" id="github-discover-link" href="https://github.com/BilalDariyeri?tab=repositories"
+            target="_blank" rel="noopener noreferrer" aria-label="GitHub repositori listesine git">
+            <span class="projects-github-discover__octicon" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </span>
+            <span class="projects-github-discover__cta">GitHub’da tüm repoları gör</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section hidden">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="section-title">Birlikte Harika İşler Çıkaralım!</h2>
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Gönderildi!');">
+            <input type="text" placeholder="Adınız" required />
+            <input type="email" placeholder="E-Posta" required />
+            <textarea placeholder="Mesajınız..." rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary submit-btn">Gönder <span class="arrow">→</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- AI Chat Assistant -->
+  <div id="ai-chat-container">
+    <div id="ai-chat-trigger">
+      <div class="chat-icon">
+        <span class="icon-blob"></span>
+        <span class="icon-text">Sana Bilal hakkında nasıl yardımcı olabilirim?</span>
+      </div>
+    </div>
+    <div id="ai-chat-box" class="chat-hidden">
+      <div class="chat-header">
+        <div class="header-info">
+          <span class="status-dot"></span>
+          <h3>Agent Bilal</h3>
+        </div>
+        <button id="chat-close">×</button>
+      </div>
+      <div id="chat-messages">
+        <div class="message system">
+          <p>Sistem başlatıldı... Bilal Dariyeri Portfolyo Asistanı hazır.</p>
+        </div>
+        <div class="message bot">
+          <p>Selam! Ben Bilal'in Agentic AI asistanıyım. Sana projelerim, yeteneklerim veya teknoloji vizyonum hakkında
+            nasıl yardımcı olabilirim?</p>
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Bir soru sor..." autocomplete="off">
+        <button id="chat-send">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Proje mimarisi modal (Mermaid) -->
+  <div id="project-modal" class="project-modal project-modal--hidden" aria-hidden="true">
+    <div class="project-modal__backdrop" data-modal-close></div>
+    <div class="project-modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <button type="button" class="project-modal__close" id="project-modal-close" aria-label="Kapat">×</button>
+      <h2 id="modal-project-title" class="project-modal__title"></h2>
+      <p id="modal-description" class="project-modal__description"></p>
+      <div id="modal-mermaid" class="mermaid" aria-label="Mimari şema"></div>
+      <a class="project-modal__github btn btn-github btn-github--modal" id="modal-github-btn" href="#" target="_blank"
+        rel="noopener noreferrer" style="display: none;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+        </svg>
+        GitHub’da aç
+      </a>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <!-- GSAP for complex animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
